@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <button class="toggle-btn">☰ Menu</button>
+        <h2 class="logo">MyApp</h2>
+        <button class="logout-btn">Logout</button>
+    </header>
+
+    <!-- Layout -->
+    <div class="dashboard-container">
+        <!-- sidebar -->
+        <aside class="sidebar">
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Users</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+        <!-- Main Content -->
+
+        <main class="main-content">
+            <h2>User List</h2>
+            <button class="add-user-btn">+ Add Users</button>
+            <!-- Hidden Form -->
+            <form class="add-user-form">
+                <label for="ID">ID:</label>
+                <input type="text" id="user-id"><br><br>
+                <span class="error" id="id-error"></span>
+                <label for="name">Name:</label>
+                <input type="text" id="name"><br><br>
+                <span class="error" id="name-error"></span>
+                <label for="email">Email:</label>
+                <input type="Email" id="email"><br><br>
+                <span class="error" id="email-error"></span>
+                <label for="role">Role:</label>
+                <input type="text" id="role"><br><br>
+                <span class="error" id="role-error"></span>
+                <button id="save-user" type="button">Save</button>
+
+            </form>
+            <div id="success-msg" style="display:none; color:green; margin-top:10px;">
+                ✅ User added successfully!
+            </div>
+
+            <!-- Table -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody id="userTableBody">
+                    <tr>
+                        <td>1</td>
+                        <td>Bramha</td>
+                        <td>bramha@gmail.com</td>
+                        <td>Creator</td>
+                        <td><button class="delete-btn">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Vishnu</td>
+                        <td>vishnu@gmail.com</td>
+                        <td>Ruler</td>
+                        <td><button class="delete-btn">Delete</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Shiva</td>
+                        <td>shiva@gmail.com</td>
+                        <td>Destroyer</td>
+                        <td><button class="delete-btn">Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
